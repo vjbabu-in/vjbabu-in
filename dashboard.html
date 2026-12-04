@@ -4,259 +4,178 @@
 <head>
 
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Dashboard | Learn With Vijay</title>
 
-<link rel="stylesheet" href="style.css">
+<meta name="description"
+content="Student Dashboard - Learn With Vijay">
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
 
 </head>
 
-
 <body>
 
+<!-- Sidebar -->
 
-<header>
-
-<nav class="navbar">
+<aside class="sidebar">
 
 <div class="logo">
-Learn With <span>Vijay</span>
+<h2>Learn<span>WithVijay</span></h2>
 </div>
 
-</nav>
+<ul>
+
+<li class="active">
+<i class="fa-solid fa-house"></i>
+<span>Dashboard</span>
+</li>
+
+<li>
+<i class="fa-solid fa-book"></i>
+<span>My Courses</span>
+</li>
+
+<li>
+<i class="fa-solid fa-chart-line"></i>
+<span>Progress</span>
+</li>
+
+<li>
+<i class="fa-solid fa-certificate"></i>
+<span>Certificates</span>
+</li>
+
+<li>
+<i class="fa-solid fa-user"></i>
+<span>Profile</span>
+</li>
+
+<li>
+<i class="fa-solid fa-gear"></i>
+<span>Settings</span>
+</li>
+
+<li>
+<i class="fa-solid fa-right-from-bracket"></i>
+<span>Logout</span>
+</li>
+
+</ul>
+
+</aside>
+
+<!-- Main Content -->
+
+<div class="main-content">
+
+<header class="topbar">
+
+<h1>Welcome Back 👋</h1>
+
+<div class="user-info">
+
+<img src="assets/images/vijay.jpg" alt="User">
+
+<span>Vijay Kumar</span>
+
+</div>
 
 </header>
 
+<!-- Stats -->
 
+<section class="stats-grid">
 
+<div class="stat-card">
 
+<h2>5</h2>
 
-<section class="course-hero">
+<p>Courses</p>
 
-<h1>
-📊 Student Dashboard
-</h1>
+</div>
 
-<p>
-Track your learning progress
-</p>
+<div class="stat-card">
 
+<h2>18</h2>
 
-<a href="courses.html">
-<button class="btn">
-⬅ Back To Courses
-</button>
-</a>
+<p>Lessons Completed</p>
 
+</div>
+
+<div class="stat-card">
+
+<h2>82%</h2>
+
+<p>Progress</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>2</h2>
+
+<p>Certificates</p>
+
+</div>
 
 </section>
 
+<!-- My Courses -->
 
+<section class="courses">
 
+<h2>My Courses</h2>
 
-
-
-
-<section class="section">
-
-
-<h2 class="title">
-👨‍🎓 Student Profile
-</h2>
-
-
+<div class="course-grid">
 
 <div class="course-card">
 
+<h3>HTML5</h3>
 
-<h2>
-Vijay Student
-</h2>
+<p>Progress: 100%</p>
 
-
-<p>
-📚 Course: Web Development
-</p>
-
-
-<p>
-⭐ Level: Beginner
-</p>
-
-
-<p>
-🏆 Status: Learning
-</p>
-
+<button>Continue</button>
 
 </div>
-
-
-
-
-
-<h2 class="title">
-📈 My Progress
-</h2>
-
-
-
-<div class="course-container">
-
 
 <div class="course-card">
 
-<h2>
-🌐 HTML
-</h2>
+<h3>CSS3</h3>
 
-<p>
-Progress: 95%
-</p>
+<p>Progress: 80%</p>
 
-<progress value="95" max="100"></progress>
+<button>Continue</button>
 
 </div>
-
-
-
 
 <div class="course-card">
 
-<h2>
-🎨 CSS
-</h2>
+<h3>JavaScript</h3>
 
-<p>
-Progress: 80%
-</p>
+<p>Progress: 40%</p>
 
-<progress value="80" max="100"></progress>
+<button>Continue</button>
 
 </div>
 
-
-
-
-<div class="course-card">
-
-<h2>
-⚡ JavaScript
-</h2>
-
-<p>
-Progress: 60%
-</p>
-
-<progress value="60" max="100"></progress>
-
 </div>
 
-
-
-
-<div class="course-card">
-
-<h2>
-🐍 Python
-</h2>
-
-<p>
-Progress: 40%
-</p>
-
-<progress value="40" max="100"></progress>
-
-</div>
-
-
-
-</div>
-
-
-<br>
-
-
-
-<a href="certificate.html">
-
-<button class="course-btn">
-
-🎓 Get Certificate
-
-</button>
-
-</a>
-
-
-
-<a href="quiz.html">
-
-<button class="course-btn">
-
-📝 Take Quiz
-
-</button>
-
-</a>
-
-<br><br>
-
-<a href="profile.html">
-
-<button class="course-btn">
-
-👤 My Profile
-
-</button>
-
-</a>
-
-
-
-<button class="course-btn" onclick="logout()">
-
-🚪 Logout
-
-</button>
-<script>
-
-function logout(){
-
-localStorage.clear();
-
-alert("Logged out successfully");
-
-window.location.href="login.html";
-
-}
-
-</script>
 </section>
-
-
-
-
-
 
 <footer>
 
-<h2>
-Learn With Vijay
-</h2>
-
-
-<p>
-Learn Skills • Build Your Future ❤️
-</p>
-
+<p>© 2026 Learn With Vijay | VjBabu Technologies</p>
 
 </footer>
 
+</div>
 
+<script src="js/dashboard.js"></script>
 
 </body>
-
 </html>
