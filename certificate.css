@@ -1,0 +1,53 @@
+body{
+margin:0;
+padding:30px;
+font-family:Poppins,sans-serif;
+background:#050816;
+}
+
+.certificate{
+max-width:900px;
+margin:auto;
+background:#fff;
+color:#111;
+padding:20px;
+border-radius:20px;
+}
+
+.border{
+border:8px solid #00bcd4;
+padding:50px;
+text-align:center;
+}
+
+h1{
+font-size:42px;
+margin:20px 0;
+}
+
+h2{
+font-size:38px;
+color:#0077b6;
+}
+
+h3{
+font-size:28px;
+margin:20px 0;
+}
+
+.certificate-footer{
+display:flex;
+justify-content:space-between;
+margin-top:50px;
+}
+
+.download-btn{
+margin-top:40px;
+padding:15px 30px;
+border:none;
+background:#00bcd4;
+color:#fff;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+}
