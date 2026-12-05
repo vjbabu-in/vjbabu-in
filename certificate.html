@@ -4,208 +4,60 @@
 <head>
 
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Certificate | Learn With Vijay</title>
+<title>Course Certificate | Learn With Vijay</title>
 
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/certificate.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
 
 </head>
 
-
 <body>
 
+<div class="certificate">
 
-<header>
+<div class="border">
 
-<nav class="navbar">
+<h4>Learn With Vijay</h4>
 
-<div class="logo">
-Learn With <span>Vijay</span>
+<h1>Certificate of Completion</h1>
+
+<p>This certificate is proudly presented to</p>
+
+<h2 id="studentName">Vijay Kumar</h2>
+
+<p>For successfully completing</p>
+
+<h3 id="courseName">HTML5 Complete Course</h3>
+
+<p>Completion Date</p>
+
+<h4 id="date">05 December 2026</h4>
+
+<div class="certificate-footer">
+
+<div>
+<p>Instructor</p>
+<strong>Vijay Babu</strong>
 </div>
 
-</nav>
-
-</header>
-
-
-
-
-
-<section class="course-hero">
-
-<h1>
-🎓 Certificate Generator
-</h1>
-
-<p>
-Generate your course completion certificate
-</p>
-
-
-<a href="courses.html">
-
-<button class="btn">
-⬅ Back To Courses
-</button>
-
-</a>
-
-</section>
-
-
-
-
-
-
-
-<section class="section">
-
-
-<div class="course-card">
-
-
-<h2>
-Enter Your Name
-</h2>
-
-
-<input 
-type="text"
-id="studentName"
-placeholder="Your Name"
-class="certificate-input">
-
-
-
-<br><br>
-
-
-<button class="course-btn" onclick="generateCertificate()">
-
-Generate Certificate
-
-</button>
-
-
+<div>
+<p>Certificate ID</p>
+<strong>LWV-2026-0001</strong>
+</div>
 
 </div>
 
-
-<br>
-
-
-
-
-<div id="certificate" class="certificate-box">
-
-
-<h1>
-🏆 Certificate of Completion
-</h1>
-
-
-<p>
-This certificate is proudly presented to
-</p>
-
-
-<h2 id="name">
-Student Name
-</h2>
-
-
-<p>
-
-For successfully completing
-
-</p>
-
-
-<h2>
-Learn With Vijay Course
-</h2>
-
-
-<p>
-HTML • CSS • JavaScript • Programming
-</p>
-
-
-<h3>
-Issued by Vijay Babu ❤️
-</h3>
-
+<button onclick="window.print()" class="download-btn">
+<i class="fa-solid fa-download"></i>
+Download / Print Certificate
+</button>
 
 </div>
 
+</div>
 
-
-<br>
-
-
-<button class="course-btn" onclick="window.print()">
-
-🖨 Print Certificate
-
-</button>
-
-
-
-</section>
-
-
-
-
-
-
-
-<footer>
-
-<h2>
-Learn With Vijay
-</h2>
-
-<p>
-Learn Skills • Build Your Future ❤️
-</p>
-
-</footer>
-
-
-
-
-
-
-<script>
-
-function generateCertificate(){
-
-let name =
-document.getElementById("studentName").value;
-
-
-if(name==""){
-
-alert("Please enter your name");
-
-return;
-
-}
-
-
-document.getElementById("name").innerHTML=name;
-
-
-}
-
-
-
-</script>
-
-
-
-</body>
-
-</html>
+<script src="js/c
