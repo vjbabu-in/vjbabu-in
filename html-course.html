@@ -1,40 +1,93 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-<title>HTML Course</title>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HTML Complete Course | Learn With Vijay</title>
+
+<link rel="stylesheet" href="css/course-page.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
 </head>
 
 <body>
 
-<h1>HTML Course Videos</h1>
+<header class="course-header">
 
-<iframe width="100%" height="250"
-src="https://www.youtube.com/results?search_query=HTML+full+course+Telugu">
-</iframe>
-<h2>📈 Course Progress</h2>
-<a href="html-notes.pdf" download>
-  <button>📄 Download HTML Notes (PDF)</button>
+<h1>HTML Complete Course</h1>
+
+<a href="courses.html" class="back-btn">
+<i class="fa-solid fa-arrow-left"></i> Back to Courses
 </a>
-<progress id="progressBar" value="0" max="100"></progress>
-<p id="progressText">0% Completed</p>
 
-<button onclick="increaseProgress()">Complete Next Lesson</button>
+</header>
 
-<script>
-let progress = 0;
+<section class="course-banner">
 
-function increaseProgress(){
-  if(progress < 100){
-    progress += 10;
-    document.getElementById("progressBar").value = progress;
-    document.getElementById("progressText").innerHTML =
-      progress + "% Completed";
+<h2>Become a Professional HTML Developer</h2>
 
-    if(progress == 100){
-      alert("🎉 Congratulations! Course Completed.");
-    }
-  }
-}
-</script>
+<p>Start from the basics and build real-world web pages step by step.</p>
+
+</section>
+
+<section class="course-content">
+
+<h2>Course Lessons</h2>
+
+<div class="lesson-list">
+
+<a href="lesson.html" class="lesson-item">
+<span>📘 Lesson 1:</span> Introduction to HTML
+</a>
+
+<a href="lesson.html" class="lesson-item">
+<span>📘 Lesson 2:</span> HTML Document Structure
+</a>
+
+<a href="lesson.html" class="lesson-item">
+<span>📘 Lesson 3:</span> Headings & Paragraphs
+</a>
+
+<a href="lesson.html" class="lesson-item">
+<span>📘 Lesson 4:</span> Links & Images
+</a>
+
+<a href="lesson.html" class="lesson-item">
+<span>📘 Lesson 5:</span> Lists & Tables
+</a>
+
+<a href="lesson.html" class="lesson-item">
+<span>📘 Lesson 6:</span> Forms
+</a>
+
+<a href="lesson.html" class="lesson-item">
+<span>📘 Lesson 7:</span> Semantic HTML
+</a>
+
+<a href="quiz.html" class="lesson-item quiz">
+📝 Take HTML Quiz
+</a>
+
+<a href="certificate.html" class="lesson-item certificate">
+🏆 Get Certificate
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Learn With Vijay | VjBabu Technologies</p>
+
+</footer>
+
+<script src="js/course-page.js"></script>
+
 </body>
 </html>
